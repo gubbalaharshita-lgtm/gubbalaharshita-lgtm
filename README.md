@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there! 👋 I'm Sri Satya Harshitha
 
-<!--
-**gubbalaharshita-lgtm/gubbalaharshita-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year B.Sc. Computer Science student.
 
-Here are some ideas to get you started:
+💻 Interested in software development, web technologies and databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, SQL and web development.
+
+🛠️ **Technical Skills**
+- Programming: C, Python, Java (Basic)
+- Web: HTML, CSS, JavaScript (Basic)
+- Database: SQL, SQLite, DBMS
+- Framework: Flask
+
+🚀 **Projects**
+- Smart Manufacturing System – Flask, Python and SQLite based machine monitoring application.
+- Personal Portfolio Website – HTML and CSS.
+
+🎯 **Career Goal:** To become a skilled software developer by building practical projects and continuously learning.
+
+📫 **Contact:** gubbalaharshita@gmail.com
+
+Thanks for visiting my profile! 😊
